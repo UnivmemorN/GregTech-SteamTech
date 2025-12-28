@@ -8,10 +8,9 @@ import gregtech.api.unification.material.Materials;
 import gregtech.api.util.GTLog;
 import gregtech.api.util.GTUtility;
 import gregtech.common.ConfigHolder;
-import keqing.gtsteam.common.metatileentities.multi.steam.MetaTileEntitySteamSolarBoiler;
+import keqing.gtsteam.common.metatileentities.multi.generator.MetaTileEntitySteamSolarBoiler;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.network.PacketBuffer;
-import net.minecraft.world.World;
 import net.minecraftforge.fluids.Fluid;
 import net.minecraftforge.fluids.FluidRegistry;
 import net.minecraftforge.fluids.FluidStack;
@@ -79,11 +78,6 @@ public class SolarBoilerRecipeLogic extends AbstractRecipeLogic implements ICate
         super.update();
     }
 
-
-    public boolean wasActiveAndNeedsUpdate() {
-        return this.wasActiveAndNeedsUpdate;
-    }
-
     @Override
     protected boolean canProgressRecipe() {
         return super.canProgressRecipe() && !(metaTileEntity instanceof IMultiblockController &&
@@ -130,12 +124,6 @@ public class SolarBoilerRecipeLogic extends AbstractRecipeLogic implements ICate
                 excessWater %= STEAM_PER_WATER;
                 FluidStack drainedWater = getBoilerFluidFromContainer(getInputTank(), amount);
                 if (amount != 0 && (drainedWater == null || drainedWater.amount < amount)) {
-                    if (drainedWater == null) {
-                        //GTLog.logger.warn("MeowBomb because is DW is Null " + amount);
-                    } else {
-                        //GTLog.logger.warn("MeowBomb because DW AMOUNT:" + drainedWater.amount + " < "+amount);
-                    }
-                    //GTLog.logger.warn("Warning Bomb!" + drainedWater.toString() + " " + drainedWater.amount + " " + amount);
                     if (!bombFlag) {
                         getMetaTileEntity().explodeMultiblock((1.0f * currentHeat / getMaximumHeat()) * 8.0f);
                     } else {
