@@ -13,6 +13,7 @@ import gregtech.client.renderer.ICubeRenderer;
 
 import gregtech.client.renderer.texture.Textures;
 
+import gregtech.common.blocks.BlockFireboxCasing;
 import gregtech.common.blocks.BlockMetalCasing;
 import gregtech.common.blocks.MetaBlocks;
 import gregtech.core.sound.GTSoundEvents;
@@ -43,18 +44,23 @@ public class MetaTileEntityHeatFurnace extends HeatMultiblockController {
     @Override
     protected @NotNull BlockPattern createStructurePattern() {
         return FactoryBlockPattern.start()
-                .aisle("CMC", "CCC", "CCC")
-                .aisle("CCC", "C#C", "CCC")
-                .aisle("CCC", "CSC", "CCC")
+                .aisle("FFF", "CCC", "#C#")
+                .aisle("FCF", "C#C", "#M#")
+                .aisle("FFF", "CSC", "#C#")
                 .where('S', selfPredicate())
-                .where('C', states(getCasingState()).setMinGlobalLimited(14)
-                        .or(abilities(MultiblockAbility.EXPORT_ITEMS).setMinGlobalLimited(1).setMaxGlobalLimited(2))
-                        .or(abilities(MultiblockAbility.IMPORT_ITEMS).setMinGlobalLimited(1).setMaxGlobalLimited(2))
+                .where('C', states(getCasingState())
+                        .or(abilities(MultiblockAbility.EXPORT_ITEMS).setMinGlobalLimited(1).setMaxGlobalLimited(3))
+                        .or(abilities(MultiblockAbility.IMPORT_ITEMS).setMinGlobalLimited(1).setMaxGlobalLimited(3))
                         .or(abilities(MultiblockAbility.INPUT_HEAT).setExactLimit(1))
                 )
                 .where('M', abilities(MultiblockAbility.MUFFLER_HATCH))
+                .where('F', states(getFireBoxState()))
                 .where('#', any())
                 .build();
+    }
+
+    private IBlockState getFireBoxState() {
+        return MetaBlocks.BOILER_FIREBOX_CASING.getState(BlockFireboxCasing.FireboxCasingType.STEEL_FIREBOX);
     }
 
     private static IBlockState getCasingState() {
