@@ -27,20 +27,18 @@ public class SolarBoilerRecipeLogic extends AbstractRecipeLogic implements ICate
 
     private static final int STEAM_PER_WATER = 160;
 
-    private static final int FLUID_DRAIN_MULTIPLIER = 100;
-    private static final int FLUID_BURNTIME_TO_EU = 800 / FLUID_DRAIN_MULTIPLIER;
-
     private int currentHeat;
     private int lastTickSteamOutput;
     private int excessProjectedEU;
     private int excessWater;
-    private boolean isWorkingEnabled;
     private boolean bombFlag = false;
+    MetaTileEntitySteamSolarBoiler metaTileEntity;
 
     public SolarBoilerRecipeLogic(MetaTileEntitySteamSolarBoiler tileEntity) {
         super(tileEntity, null);
         this.fluidOutputs = Collections.emptyList();
         this.itemOutputs = Collections.emptyList();
+        this.metaTileEntity = tileEntity;
     }
 
     /**
@@ -154,12 +152,6 @@ public class SolarBoilerRecipeLogic extends AbstractRecipeLogic implements ICate
 
     private int getMaximumHeat() {
         return MetaTileEntitySteamSolarBoiler.HEAT_MAXIMUM_PER_BLOCK;
-    }
-
-    private int getReductionWater(int generatedSteam) {
-        return (generatedSteam / STEAM_PER_WATER);
-        //每1L蒸汽用2L水
-        //recipeEUt此时为蒸汽输出量
     }
 
     private int getMaximumHeatFromMaintenance() {
@@ -303,22 +295,5 @@ public class SolarBoilerRecipeLogic extends AbstractRecipeLogic implements ICate
     protected IEnergyContainer getEnergyContainer() {
         GTLog.logger.error("Large Boiler called getEnergyContainer(), this should not be possible!");
         return super.getEnergyContainer();
-    }
-
-    public NBTTagCompound writeToNBT(NBTTagCompound data) {
-        data.setBoolean("isActive", this.isActive);
-        data.setBoolean("isWorkingEnabled", this.isWorkingEnabled());
-        data.setBoolean("wasActiveAndNeedsUpdate", this.wasActiveAndNeedsUpdate);
-        data.setInteger("progressTime", progressTime);
-        data.setInteger("maxProgress", this.maxProgressTime);
-        return data;
-    }
-
-    public void readFromNBT(NBTTagCompound data) {
-        this.isActive = data.getBoolean("isActive");
-        this.isWorkingEnabled = data.getBoolean("isWorkingEnabled");
-        this.wasActiveAndNeedsUpdate = data.getBoolean("wasActiveAndNeedsUpdate");
-        this.progressTime = data.getInteger("progressTime");
-        this.maxProgressTime = data.getInteger("maxProgress");
     }
 }
