@@ -29,7 +29,7 @@ import java.util.List;
 
 public class MetaTileEntityHeatAlloyFurnace extends HeatMultiblockController {
 
-    private static final int PARALLEL_LIMIT = 16;
+    private static final int PARALLEL_LIMIT = 8;
 
     public MetaTileEntityHeatAlloyFurnace(ResourceLocation metaTileEntityId) {
         super(metaTileEntityId, RecipeMaps.ALLOY_SMELTER_RECIPES);
