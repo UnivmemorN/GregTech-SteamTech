@@ -101,8 +101,8 @@ public class PrimitiveCombustorRecipeLogic extends AbstractRecipeLogic implement
                 // 跳过水等不可作为燃料的流体
                 if (fuelStack == null) continue;
 
-                // 尝试从内燃机燃料配方中查找匹配的配方
-                Recipe dieselRecipe = RecipeMaps.COMBUSTION_GENERATOR_FUELS.findRecipe(
+                // 尝试从燃气轮机配方中查找匹配的配方
+                Recipe dieselRecipe = RecipeMaps.GAS_TURBINE_FUELS.findRecipe(
                         GTValues.V[GTValues.MAX], Collections.emptyList(), Collections.singletonList(fuelStack));
                 // 如果找到配方且流体量足够（乘以倍数以减少整数除法误差）
                 if (dieselRecipe != null &&
@@ -441,7 +441,7 @@ public class PrimitiveCombustorRecipeLogic extends AbstractRecipeLogic implement
     @Override
     public @NotNull RecipeMap<?> @NotNull [] getJEIRecipeMapCategoryOverrides() {
         // 显示内燃机燃料和半流体燃料的配方
-        return new RecipeMap<?>[]{RecipeMaps.COMBUSTION_GENERATOR_FUELS, RecipeMaps.SEMI_FLUID_GENERATOR_FUELS};
+        return new RecipeMap<?>[]{RecipeMaps.GAS_TURBINE_FUELS, RecipeMaps.SEMI_FLUID_GENERATOR_FUELS};
     }
 
     @Override

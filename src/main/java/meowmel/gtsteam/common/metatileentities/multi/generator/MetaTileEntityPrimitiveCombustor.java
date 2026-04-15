@@ -163,7 +163,7 @@ public class MetaTileEntityPrimitiveCombustor extends MultiblockWithDisplayBase 
                     return new ButtonWidget<>()
                             .size(18)
                             .overlay(GTGuiTextures.FILTER_SETTINGS_OVERLAY.asIcon().size(16))
-                            .addTooltipLine(IKey.lang("gregtech.multiblock.large_boiler.throttle_button.tooltip"))
+                            .addTooltipLine(IKey.lang("gtsteam.multiblock.large_combustor.throttle_button.tooltip"))
                             .onMousePressed(i -> {
                                 if (throttle.isPanelOpen()) {
                                     throttle.closePanel();
@@ -192,14 +192,14 @@ public class MetaTileEntityPrimitiveCombustor extends MultiblockWithDisplayBase 
             IKey efficiency = KeyUtil.number(
                     getNumberColor(heatScaled), heatScaled, "%");
             keyManager.add(KeyUtil.lang(TextFormatting.GRAY,
-                    "gregtech.multiblock.large_boiler.efficiency", efficiency));
+                    "gtsteam.multiblock.large_combustor.efficiency", efficiency));
 
             // Throttle line
             IKey throttle = KeyUtil.number(
                     getNumberColor(throttleAmt),
                     throttleAmt, "%");
             keyManager.add(KeyUtil.lang(TextFormatting.GRAY,
-                    "gregtech.multiblock.large_boiler.throttle", throttle));
+                    "gtsteam.multiblock.large_combustor.throttle", throttle));
         }
     }
 
@@ -228,7 +228,7 @@ public class MetaTileEntityPrimitiveCombustor extends MultiblockWithDisplayBase 
                                 .asWidget()
                                 .size(16)
                                 .marginRight(4))
-                        .child(IKey.lang("gregtech.multiblock.large_boiler.throttle.title")
+                        .child(IKey.lang("gtsteam.multiblock.large_combustor.throttle.title")
                                 .asWidget()
                                 .heightRel(1.0f)))
                 .child(Flow.row()
@@ -324,7 +324,7 @@ public class MetaTileEntityPrimitiveCombustor extends MultiblockWithDisplayBase 
 
     @Override
     public String[] getDescription() {
-        return new String[]{I18n.format("gregtech.multiblock.large_boiler.description")};
+        return new String[]{I18n.format("gtsteam.multiblock.large_combustor.description")};
     }
 
     @Override
