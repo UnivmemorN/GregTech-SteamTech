@@ -51,7 +51,7 @@ import java.util.List;
 public class MetaTileEntityAlloyKiln extends RecipeMapPrimitiveMultiblockController {
 
 
-    private static final SoftTemplate TEMPLATE = TemplatePool.getInstance().register("gtsteam:alloy_klin", () ->
+    private static final SoftTemplate TEMPLATE = TemplatePool.getInstance().register("gtsteam:alloy_kiln", () ->
             DeclarativePatternBuilder.start()
                     .aisle("XXX", "XXX", "#X#")
                     .aisle("XXX", "X&X", "#X#")
@@ -178,12 +178,17 @@ public class MetaTileEntityAlloyKiln extends RecipeMapPrimitiveMultiblockControl
     }
 
     @Override
-    public void addInformation(ItemStack stack, World player, List<String> tooltip, boolean advanced) {
+    public double getPollutionAmount() {
+        return 0.0025;
+    }
+
+    @Override
+    public void addInformation(ItemStack stack, World player, @NotNull List<String> tooltip, boolean advanced) {
         InformationHandler.topTooltips("大型原始人熔炉", tooltip);
         super.addInformation(stack, player, tooltip, advanced);
         TooltipBuilder.create().addSpecialLogic().build(this, tooltip);
-        tooltip.add(I18n.format("gtsteam.machine.alloy_klin.tooltip.1"));
-        tooltip.add(I18n.format("gtsteam.machine.alloy_klin.tooltip.2"));
-        tooltip.add(I18n.format("gtsteam.machine.alloy_klin.tooltip.3"));
+        tooltip.add(I18n.format("gtsteam.machine.alloy_kiln.tooltip.1"));
+        tooltip.add(I18n.format("gtsteam.machine.alloy_kiln.tooltip.2"));
+        tooltip.add(I18n.format("gtsteam.machine.alloy_kiln.tooltip.3"));
     }
 }
