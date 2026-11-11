@@ -1,0 +1,62 @@
+[
+  {
+    "name": "manifest_1.12.2.json",
+    "vanilla": "manifest_1.12.2.json",
+    "size": 18416,
+    "sha256": "56dac2e1caa872d7e37a7b5523056cd812dca94f912ad2bd652817bee60edca4",
+    "urls": [
+      "https://piston-meta.mojang.com/v1/packages/832d95b9f40699d4961394dcf6cf549e65f15dc5/1.12.2.json"
+    ]
+  },
+  {
+    "name": "client.jar",
+    "vanilla": "1.12.2/client.jar",
+    "size": 10180113,
+    "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f",
+    "urls": [
+      "https://piston-data.mojang.com/v1/objects/0f275bc1547d01fa5f56ba34bdc87d981ee12daf/client.jar"
+    ]
+  },
+  {
+    "name": "server.jar",
+    "vanilla": "1.12.2/server.jar",
+    "size": 30222121,
+    "sha256": "fe1f9274e6dad9191bf6e6e8e36ee6ebc737f373603df0946aafcded0d53167e",
+    "urls": [
+      "https://piston-data.mojang.com/v1/objects/886945bfb2b978778c3a0288fd7fab09d315b25f/server.jar"
+    ]
+  },
+  {
+    "name": "mcp-1.12.2-srg.zip",
+    "unpack": "de/oceanlabs/mcp/mcp_stable/39",
+    "size": 653744,
+    "sha256": "bea27218818448851594889bf7d984df614ffc698bbe41599dd6237d627e3782",
+    "urls": [
+      "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp/1.12.2/mcp-1.12.2-srg.zip",
+      "https://maven.minecraftforge.net/releases/de/oceanlabs/mcp/mcp/1.12.2/mcp-1.12.2-srg.zip",
+      "https://maven.neoforged.net/releases/de/oceanlabs/mcp/mcp/1.12.2/mcp-1.12.2-srg.zip"
+    ]
+  },
+  {
+    "name": "mcp_stable-39-1.12.zip",
+    "unpack": "de/oceanlabs/mcp/mcp_stable/39",
+    "size": 378607,
+    "sha256": "13a31f28c11f8f395ffe7e8563ade459f5a0ee46493abbbde3ce6e9493ac4152",
+    "urls": [
+      "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_stable/39-1.12/mcp_stable-39-1.12.zip",
+      "https://maven.minecraftforge.net/releases/de/oceanlabs/mcp/mcp_stable/39-1.12/mcp_stable-39-1.12.zip",
+      "https://maven.neoforged.net/releases/de/oceanlabs/mcp/mcp_stable/39-1.12/mcp_stable-39-1.12.zip"
+    ]
+  },
+  {
+    "name": "forge-1.12.2-14.23.5.2847-userdev.jar",
+    "unpack": "net/minecraftforge/forge/1.12.2-14.23.5.2847/unpacked",
+    "size": 5309560,
+    "sha256": "5d8599f09365beb7ed2173f44fd99ea595bfe7fee9604f463d836e8e297fed43",
+    "urls": [
+      "https://maven.minecraftforge.net/net/minecraftforge/forge/1.12.2-14.23.5.2847/forge-1.12.2-14.23.5.2847-userdev.jar",
+      "https://maven.minecraftforge.net/releases/net/minecraftforge/forge/1.12.2-14.23.5.2847/forge-1.12.2-14.23.5.2847-userdev.jar",
+      "https://maven.neoforged.net/releases/net/minecraftforge/forge/1.12.2-14.23.5.2847/forge-1.12.2-14.23.5.2847-userdev.jar"
+    ]
+  }
+]

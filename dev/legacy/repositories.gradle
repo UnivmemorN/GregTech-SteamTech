@@ -1,0 +1,21 @@
+// Keep upstream build files intact. The mirror contains pinned tooling for this workspace.
+def mirror = new File(System.getProperty('gtsteam.dev.maven')).toURI()
+beforeSettings { settings ->
+    settings.pluginManagement.repositories.maven { url = mirror }
+}
+gradle.beforeProject { project ->
+    project.repositories.exclusiveContent {
+        forRepository { project.repositories.maven { name = 'LockedLegacyTooling'; url = mirror } }
+        filter {
+            includeVersion('net.java.dev.jna', 'jna', '5.13.0')
+            includeVersion('net.java.dev.jna', 'jna-platform', '5.13.0')
+            includeVersion('net.bytebuddy', 'byte-buddy', '1.12.18')
+            includeVersion('net.bytebuddy', 'byte-buddy-agent', '1.12.18')
+            includeVersion('net.bytebuddy', 'byte-buddy-parent', '1.12.18')
+            includeModule('org.scala-lang', 'scala-actors-migration_2.11')
+            includeModule('org.scala-lang', 'scala-parser-combinators_2.11')
+            includeModule('org.scala-lang', 'scala-swing_2.11')
+            includeModule('org.scala-lang', 'scala-xml_2.11')
+        }
+    }
+}

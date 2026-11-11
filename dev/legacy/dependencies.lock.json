@@ -1,0 +1,201 @@
+[
+  {
+    "path": "maven/com/gtnewhorizons/retrofuturagradle/1.4.1/retrofuturagradle-1.4.1.jar",
+    "sha256": "78831fef9733beba60c37b306a1d084e18db68a9c93efaf20f29c3f416d07e6f",
+    "size": 46866622,
+    "urls": [
+      "https://github.com/GTNewHorizons/RetroFuturaGradle/releases/download/1.4.1/retrofuturagradle-1.4.1.jar",
+      "https://nexus.gtnewhorizons.com/repository/public/com/gtnewhorizons/retrofuturagradle/1.4.1/retrofuturagradle-1.4.1.jar"
+    ]
+  },
+  {
+    "path": "maven/com/gtnewhorizons/retrofuturagradle/1.4.1/retrofuturagradle-1.4.1.pom",
+    "sha256": "4ad50d9b886cf1ba4e15ffa08b52121a5857db341ead831e3e37937af3ed45e0",
+    "size": 155,
+    "text": "<project><modelVersion>4.0.0</modelVersion><groupId>com.gtnewhorizons</groupId><artifactId>retrofuturagradle</artifactId><version>1.4.1</version></project>"
+  },
+  {
+    "path": "maven/com/gtnewhorizons/retrofuturagradle/com.gtnewhorizons.retrofuturagradle.gradle.plugin/1.4.1/com.gtnewhorizons.retrofuturagradle.gradle.plugin-1.4.1.pom",
+    "sha256": "b4733153d69a0278d7dea7d073e0edab78ccdc7f91eed7d75d587b29542e047c",
+    "size": 387,
+    "text": "<project><modelVersion>4.0.0</modelVersion><groupId>com.gtnewhorizons.retrofuturagradle</groupId><artifactId>com.gtnewhorizons.retrofuturagradle.gradle.plugin</artifactId><version>1.4.1</version><packaging>pom</packaging><dependencies><dependency><groupId>com.gtnewhorizons</groupId><artifactId>retrofuturagradle</artifactId><version>1.4.1</version></dependency></dependencies></project>"
+  },
+  {
+    "path": "maven/com/gtnewhorizons/rfgJavacPlugin/1.4.1/rfgJavacPlugin-1.4.1.jar",
+    "sha256": "2f04b8aa20bdae29e4c028f40dbf8b28552bc85fe9b88c91251981a91cbbb743",
+    "size": 4946060,
+    "urls": [
+      "https://github.com/GTNewHorizons/RetroFuturaGradle/releases/download/1.4.1/rfgJavacPlugin-1.4.1.jar",
+      "https://nexus.gtnewhorizons.com/repository/public/com/gtnewhorizons/rfgJavacPlugin/1.4.1/rfgJavacPlugin-1.4.1.jar"
+    ]
+  },
+  {
+    "path": "maven/com/gtnewhorizons/rfgJavacPlugin/1.4.1/rfgJavacPlugin-1.4.1.pom",
+    "sha256": "8a9e0931981092d34a01dbb83695f5983726e02af8e5a0eb1be8d210528287b0",
+    "size": 152,
+    "text": "<project><modelVersion>4.0.0</modelVersion><groupId>com.gtnewhorizons</groupId><artifactId>rfgJavacPlugin</artifactId><version>1.4.1</version></project>"
+  },
+  {
+    "path": "maven/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.jar",
+    "sha256": "39200c13a72b6a3f4ec43c7b6d2fb78ecbeb25c29e986f4efa572636b39d750e",
+    "size": 3952540,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.jar",
+      "https://maven.aliyun.com/repository/central/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.jar"
+    ]
+  },
+  {
+    "path": "maven/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.pom",
+    "sha256": "7b4b21f812a83904e9c18145d38eaa55a3309c9c91febc6007ba06f4d50cf987",
+    "size": 15834,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.pom",
+      "https://maven.aliyun.com/repository/central/net/bytebuddy/byte-buddy/1.12.18/byte-buddy-1.12.18.pom"
+    ]
+  },
+  {
+    "path": "maven/net/bytebuddy/byte-buddy-agent/1.12.18/byte-buddy-agent-1.12.18.jar",
+    "sha256": "c31a3256b2df60a5d227971798f73b5aa268a0cb854ecec39ffa6e372eecde21",
+    "size": 256421,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.12.18/byte-buddy-agent-1.12.18.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/bytebuddy/byte-buddy-agent/1.12.18/byte-buddy-agent-1.12.18.jar",
+      "https://maven.aliyun.com/repository/central/net/bytebuddy/byte-buddy-agent/1.12.18/byte-buddy-agent-1.12.18.jar"
+    ]
+  },
+  {
+    "path": "maven/net/bytebuddy/byte-buddy-agent/1.12.18/byte-buddy-agent-1.12.18.pom",
+    "sha256": "cd6824605ea90857ddecbfd0b0029c75de67516bcb37dc4abd931287d02170ee",
+    "size": 10440,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.12.18/byte-buddy-agent-1.12.18.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/bytebuddy/byte-buddy-agent/1.12.18/byte-buddy-agent-1.12.18.pom",
+      "https://maven.aliyun.com/repository/central/net/bytebuddy/byte-buddy-agent/1.12.18/byte-buddy-agent-1.12.18.pom"
+    ]
+  },
+  {
+    "path": "maven/net/bytebuddy/byte-buddy-parent/1.12.18/byte-buddy-parent-1.12.18.pom",
+    "sha256": "4ff888dbc1dfc7e232a21132bed3e19eb284c3948423a5f9ce95f30184367c31",
+    "size": 58410,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-parent/1.12.18/byte-buddy-parent-1.12.18.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/bytebuddy/byte-buddy-parent/1.12.18/byte-buddy-parent-1.12.18.pom",
+      "https://maven.aliyun.com/repository/central/net/bytebuddy/byte-buddy-parent/1.12.18/byte-buddy-parent-1.12.18.pom"
+    ]
+  },
+  {
+    "path": "maven/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar",
+    "sha256": "66d4f819a062a51a1d5627bffc23fac55d1677f0e0a1feba144aabdd670a64bb",
+    "size": 1879325,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar",
+      "https://maven.aliyun.com/repository/central/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar"
+    ]
+  },
+  {
+    "path": "maven/net/java/dev/jna/jna/5.13.0/jna-5.13.0.pom",
+    "sha256": "f515c2578178f45247ecca7a9e1db109531b1c42f2424e253ceeb0f6b8d42374",
+    "size": 2030,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.13.0/jna-5.13.0.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/java/dev/jna/jna/5.13.0/jna-5.13.0.pom",
+      "https://maven.aliyun.com/repository/central/net/java/dev/jna/jna/5.13.0/jna-5.13.0.pom"
+    ]
+  },
+  {
+    "path": "maven/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.jar",
+    "sha256": "474d7b88f6e97009b6ec1d98c3024dd95c23187c65dabfbc35331bcac3d173dd",
+    "size": 1363209,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.jar",
+      "https://maven.aliyun.com/repository/central/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.jar"
+    ]
+  },
+  {
+    "path": "maven/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.pom",
+    "sha256": "63b20c8af057c98196f8789e1a21a6dddf02aa8f385e6b04b4b4f9f0df257066",
+    "size": 2251,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.pom",
+      "https://maven-central.storage-download.googleapis.com/maven2/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.pom",
+      "https://maven.aliyun.com/repository/central/net/java/dev/jna/jna-platform/5.13.0/jna-platform-5.13.0.pom"
+    ]
+  },
+  {
+    "path": "maven/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar",
+    "sha256": "b89d0beb76df20c7b2c2bee59ba53b802cc48566bc3e89ac96ce6361c5c2ee38",
+    "size": 58018,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar",
+      "https://maven.aliyun.com/repository/central/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar"
+    ]
+  },
+  {
+    "path": "maven/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.pom",
+    "sha256": "c404d70926dd8d9ff77de01d30951f9dfd59a952972d3e874f678cd9b3188a8e",
+    "size": 164,
+    "text": "<project><modelVersion>4.0.0</modelVersion><groupId>org.scala-lang</groupId><artifactId>scala-actors-migration_2.11</artifactId><version>1.1.0</version></project>\r\n"
+  },
+  {
+    "path": "maven/org/scala-lang/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar",
+    "sha256": "19495ce701fd9ba3c499c137e3ad5364acee8f87a01ef99e912f995a23fd4cb1",
+    "size": 419701,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/org/scala-lang/modules/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/org/scala-lang/modules/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar",
+      "https://maven.aliyun.com/repository/central/org/scala-lang/modules/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar"
+    ]
+  },
+  {
+    "path": "maven/org/scala-lang/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.pom",
+    "sha256": "3414b8668b2c0beb6e791bfe907d4ffa82caa64735d73569c8361fecfd1a70f6",
+    "size": 166,
+    "text": "<project><modelVersion>4.0.0</modelVersion><groupId>org.scala-lang</groupId><artifactId>scala-parser-combinators_2.11</artifactId><version>1.0.1</version></project>\r\n"
+  },
+  {
+    "path": "maven/org/scala-lang/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar",
+    "sha256": "4a7c757d4d87dd37382bd777ad611b5875748aef148277cf25bb39eebb496d07",
+    "size": 726500,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/org/scala-lang/modules/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/org/scala-lang/modules/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar",
+      "https://maven.aliyun.com/repository/central/org/scala-lang/modules/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar"
+    ]
+  },
+  {
+    "path": "maven/org/scala-lang/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.pom",
+    "sha256": "e553919b2fd64cad7062425cf312d07f4ec0af202dec003670a7699078187a13",
+    "size": 153,
+    "text": "<project><modelVersion>4.0.0</modelVersion><groupId>org.scala-lang</groupId><artifactId>scala-swing_2.11</artifactId><version>1.0.1</version></project>\r\n"
+  },
+  {
+    "path": "maven/org/scala-lang/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar",
+    "sha256": "13c0d8d442bde14b73af3ed60e8d53452f9e1ad62ffbe3d944cb918df652db6f",
+    "size": 648678,
+    "urls": [
+      "https://repo.maven.apache.org/maven2/org/scala-lang/modules/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar",
+      "https://maven-central.storage-download.googleapis.com/maven2/org/scala-lang/modules/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar",
+      "https://maven.aliyun.com/repository/central/org/scala-lang/modules/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar"
+    ]
+  },
+  {
+    "path": "maven/org/scala-lang/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.pom",
+    "sha256": "75defa97233c0a0df4fc4d3bb59fd1076bb74722c3b213a89b26250c4ab3cd02",
+    "size": 151,
+    "text": "<project><modelVersion>4.0.0</modelVersion><groupId>org.scala-lang</groupId><artifactId>scala-xml_2.11</artifactId><version>1.0.2</version></project>\r\n"
+  },
+  {
+    "path": "libs/gregtech-gtqt-1.12.2-1.9.0.jar",
+    "sha256": "57a19c90d6580fa7c3af7aa184b2126814da2bd72d344488ee18defe23c3fe1a",
+    "size": 33943105,
+    "urls": [
+      "https://raw.githubusercontent.com/GTQT/VisualOres-Meowmel/a9f5e8e3b83756146796c83bbe39171d26d2a375/libs/gregtech-gtqt-1.12.2-1.9.0.jar",
+      "https://github.com/GTQT/VisualOres-Meowmel/raw/a9f5e8e3b83756146796c83bbe39171d26d2a375/libs/gregtech-gtqt-1.12.2-1.9.0.jar"
+    ]
+  }
+]
