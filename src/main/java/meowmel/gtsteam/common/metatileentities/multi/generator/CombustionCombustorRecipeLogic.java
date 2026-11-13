@@ -12,6 +12,7 @@ import gregtech.api.recipes.RecipeMaps;
 import gregtech.api.recipes.category.ICategoryOverride;
 import gregtech.api.util.GTLog;
 import gregtech.api.util.GTUtility;
+import meowmel.gtsteam.api.util.HeatHatchUtil;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.network.PacketBuffer;
 import net.minecraftforge.fluids.FluidStack;
@@ -229,10 +230,7 @@ public class CombustionCombustorRecipeLogic extends AbstractRecipeLogic implemen
     }
 
     public void changeHeat(long heat) {
-        List<IHeatable> heatable = metaTileEntity.getHeatHatch();
-        if (heatable == null) return;
-        long average = heat / heatable.size();
-        heatable.forEach(h -> h.changeHeat(average));
+        HeatHatchUtil.distribute(metaTileEntity.getHeatHatch(), heat);
     }
 
     public int getMaximumHeat() {

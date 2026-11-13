@@ -51,6 +51,7 @@ import gregtech.client.particle.VanillaParticleEffects;
 import gregtech.client.renderer.ICubeRenderer;
 import gregtech.common.ConfigHolder;
 import gregtech.core.sound.GTSoundEvents;
+import meowmel.gtsteam.api.util.HeatHatchUtil;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.entity.EntityLivingBase;
@@ -520,9 +521,7 @@ public class MetaTileEntityLargeCombustor extends MultiblockWithDisplayBase impl
     }
 
     public void changeHeat(long recipeEUt) {
-        if (this.getHeatHatch() == null) return;
-        long average = recipeEUt / heatHatch.size();
-        this.getHeatHatch().forEach(hatch -> hatch.changeHeat(average));
+        HeatHatchUtil.distribute(getHeatHatch(), recipeEUt);
     }
 
     public long getHeatStored() {

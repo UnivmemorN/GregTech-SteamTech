@@ -40,6 +40,7 @@ import gregtech.common.blocks.BlockMetalCasing;
 import gregtech.common.blocks.BlockMultiblockCasing;
 import gregtech.common.blocks.MetaBlocks;
 import lombok.Getter;
+import meowmel.gtsteam.api.util.HeatHatchUtil;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.item.ItemStack;
@@ -265,10 +266,7 @@ public class MetaTileEntityHeatFluidDrill extends MultiblockWithDisplayBase impl
 
 
     public void changeHeat(long amount) {
-        if (this.getHeatHatch() != null) {
-            long average = amount / (long) this.getHeatHatch().size();
-            this.getHeatHatch().forEach((hatch) -> hatch.changeHeat(average));
-        }
+        HeatHatchUtil.distribute(getHeatHatch(), amount);
     }
 
     public long getHeatStored() {

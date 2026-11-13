@@ -67,7 +67,7 @@ public class MetaTileEntityHeatEvaporationPond extends HeatMultiblockController 
             StructureMatchCollector.channelValueKey(GTStructureChannels.STRUCTURE_TIER.getName());
     private static final StructureDefinition<MetaTileEntityHeatEvaporationPond> STRUCTURE_DEFINITION =
             StructureDefinition.getOrBuild("gtsteam:heat_evaporation_pond", () ->
-                    StructureDefinition.<MetaTileEntityHeatEvaporationPond>builder()
+                    StructureDefinition.<MetaTileEntityHeatEvaporationPond>builder(RIGHT, UP, BACK)
                             .piece(RUNTIME_PIECE, "S")
                             .where('S', self(MetaTileEntityHeatEvaporationPond.class))
                             .end()
@@ -270,7 +270,7 @@ public class MetaTileEntityHeatEvaporationPond extends HeatMultiblockController 
 
     @NotNull
     private StructureDefinition<?> buildToolingDefinition(int toolingTier) {
-        return StructureDefinition.<MetaTileEntityHeatEvaporationPond>builder()
+        return StructureDefinition.<MetaTileEntityHeatEvaporationPond>builder(RIGHT, UP, BACK)
                 .pieceFromTemplate(RUNTIME_PIECE, buildToolingTemplate(toolingTier))
                 .end()
                 .globalAbilityLimit(MultiblockAbility.EXPORT_ITEMS, 0, 2)

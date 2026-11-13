@@ -9,6 +9,7 @@ import gregtech.api.unification.material.Materials;
 import gregtech.api.util.GTLog;
 import gregtech.api.util.GTUtility;
 import gregtech.common.ConfigHolder;
+import meowmel.gtsteam.api.util.HeatHatchUtil;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.network.PacketBuffer;
 import net.minecraftforge.fluids.Fluid;
@@ -244,10 +245,7 @@ public class HeatSteamBoilerRecipeLogic extends AbstractRecipeLogic implements I
     }
 
     public void changeHeat(long heat) {
-        List<IHeatable> heatable = metaTileEntity.getHeatHatch();
-        if (heatable == null) return;
-        long average = heat / heatable.size();
-        heatable.forEach(h -> h.changeHeat(average));
+        HeatHatchUtil.distribute(metaTileEntity.getHeatHatch(), heat);
     }
 
     private int adjustEUtForThrottle(int rawEUt) {

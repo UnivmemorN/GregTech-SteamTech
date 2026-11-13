@@ -46,6 +46,7 @@ import gregtech.api.util.KeyUtil;
 import gregtech.api.util.RelativeDirection;
 import gregtech.client.renderer.ICubeRenderer;
 import gregtech.client.renderer.texture.Textures;
+import meowmel.gtsteam.api.util.HeatHatchUtil;
 import meowmel.gtsteam.client.textures.GTSteamTextures;
 import meowmel.gtsteam.common.metatileentities.multi.DynamicStructureTooling;
 import net.minecraft.block.state.IBlockState;
@@ -840,9 +841,7 @@ public class MetaTileEntityHeatSteamBoiler extends MultiblockWithDisplayBase imp
     }
 
     public void changeHeat(long amount) {
-        if (heatHatch == null) return;
-        long average = amount / heatHatch.size();
-        heatHatch.forEach(hatch -> hatch.changeHeat(average));
+        HeatHatchUtil.distribute(heatHatch, amount);
     }
 
     public long getHeatStored() {
