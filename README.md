@@ -1,20 +1,11 @@
-## TemplateDevEnv
+# GregTech-SteamTech (Archived)
 
-Template workspace for modding Minecraft 1.12.2. Licensed under MIT, it is made for public use.
+本仓库已归档并停止维护。
 
-This template currently utilizies **Gradle 8.7** + **[RetroFuturaGradle](https://github.com/GTNewHorizons/RetroFuturaGradle) 1.3.35** + **Forge 14.23.5.2847**.
+蒸汽时代与原始机器的全部游戏内容、资源与后续维护均已并入 [GTQT/GTQTCore](https://github.com/GTQT/GTQTCore)（主合并提交 `f437b560`）。
 
-With **coremod and mixin support** that is easy to configure.
+---
 
-### Instructions:
+This repository has been archived and is no longer maintained.
 
-1. Click `use this template` at the top.
-2. Clone the repository you have created with this template.
-3. In the local repository, run the command `gradlew setupDecompWorkspace`
-4. Open the project folder in IDEA.
-5. Right-click in IDEA `build.gradle` of your project, and select `Link Gradle Project`, after completion, hit `Refresh All` in the gradle tab on the right.
-6. Run `gradlew runClient` and `gradlew runServer`, or use the auto-imported run configurations in IntelliJ like `1. Run Client`.
-
-### Mixins:
-
-- When writing Mixins on IntelliJ, it is advisable to use latest [MinecraftDev Fork for RetroFuturaGradle](https://github.com/eigenraven/MinecraftDev/releases).
+All Steam Age and primitive machine content, assets, and ongoing maintenance have been merged into [GTQT/GTQTCore](https://github.com/GTQT/GTQTCore) (merged in `f437b560`).
